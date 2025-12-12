@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a9e677f20586ce4a84618d52701bbad, type: 3}
+  m_Name: CasaInicial
+  m_EditorClassIdentifier: 
+  id: 
+  displayName: 
+  icon: {fileID: 0}
+  prefabReal: {fileID: 5316378410646454114, guid: b6c03c76d96d6664282b3eedace7050a, type: 3}
+  ghostValidPrefab: {fileID: 3552135545222054888, guid: 85e9e5a7549dc1243a3dcba2bb7acb86, type: 3}
+  ghostInvalidPrefab: {fileID: 5761136231096062011, guid: 46664b613eb125c4f917147c27e4d72e, type: 3}
+  requiresClearTile: 1

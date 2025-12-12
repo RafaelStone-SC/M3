@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a9e677f20586ce4a84618d52701bbad, type: 3}
+  m_Name: BarracaComida
+  m_EditorClassIdentifier: 
+  id: 
+  displayName: 
+  icon: {fileID: 0}
+  prefabReal: {fileID: 9065206226240083701, guid: d99e8aaf3d8874140a25b28a918feb6e, type: 3}
+  ghostValidPrefab: {fileID: 3487536356910965783, guid: 19566a9707319bc4ca0223830563be27, type: 3}
+  ghostInvalidPrefab: {fileID: 9016109944972623740, guid: 316eb60276e73e64f8bd8d51c12f974d, type: 3}
+  requiresClearTile: 1
+  cost:
+    wood: 200
+    stone: 0
+    food: 0
+    iron: 0
+    gold: 0

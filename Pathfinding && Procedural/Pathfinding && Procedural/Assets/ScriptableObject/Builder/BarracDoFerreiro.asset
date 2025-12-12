@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a9e677f20586ce4a84618d52701bbad, type: 3}
+  m_Name: BarracDoFerreiro
+  m_EditorClassIdentifier: 
+  id: 
+  displayName: 
+  icon: {fileID: 0}
+  prefabReal: {fileID: 115120563092040331, guid: f82301e9667f325429c284edde463458, type: 3}
+  ghostValidPrefab: {fileID: 7719219734419202953, guid: 5923927f2a9f8d345b13d8cecac91d81, type: 3}
+  ghostInvalidPrefab: {fileID: 1176712649415274196, guid: ab2ff3e0bfa1ef0408bcc1098827ac8e, type: 3}
+  requiresClearTile: 1
